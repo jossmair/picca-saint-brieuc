@@ -43,3 +43,8 @@ footer{background:var(--black)}.foot{min-height:110px;padding-block:1.35rem}.foo
 @media(min-width:650px){.practical-a .content{grid-template-columns:1fr 1fr}.practical-a .head{padding:28px 30px 12px}.practical-a .hours,.practical-a .where{padding:20px 30px 26px}.practical-a .where{border-top:0;border-left:1px solid #507463}}
 @media(max-width:649px){.practical-a{min-height:0;padding:105px 0 26px;background-position:72% center;background-image:linear-gradient(180deg,#10191216,#111e15a6 56%,#101912c9),url('assets/fond-pub-anglais.webp')}.practical-a>.wrap{width:min(440px,calc(100% - 36px));margin-inline:auto}}
 @media(max-width:350px){.practical-a>.wrap{width:calc(100% - 26px)}.practical-a .head,.practical-a .hours,.practical-a .where{padding-inline:16px}.practical-a .practical-button{font-size:12px}.practical-a .schedule{font-size:13px}}
+
+.logo{display:inline-flex;align-items:center;gap:.45rem}
+.logo .brand-mark{display:block;width:46px;height:44px;object-fit:contain;flex:none}
+.logo .brand-name{font:inherit;color:inherit;margin:0}
+@media(max-width:700px){.logo .brand-mark{width:37px;height:36px}}

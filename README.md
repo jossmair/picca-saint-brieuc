@@ -6,7 +6,7 @@ Site vitrine statique en français, sans dépendance de compilation. Prévisuali
 
 - Adresse confirmée par [le reportage sur le déménagement](https://www.ouest-france.fr/economie/commerce/ce-pub-emblematique-de-saint-brieuc-quitte-le-quartier-de-la-gare-pour-sinstaller-dans-le-centre-ville-03c1b2c8-ba6d-11f0-a456-5b350733c580) et [la fiche commerciale du 8 rue Michelet](https://www.mavilleenpoche.fr/commerce/picca-822278/).
 - Horaires habituels (mardi à samedi, 18 h à 1 h) concordants entre la fiche du 8 rue Michelet et la fiche cartographique du Piccadilly rue Michelet, consultées le 19 décembre 2026. La fiche cartographique reprend aussi le téléphone historique, 02 96 33 37 09. Les anciennes fiches rue de la Gare ne servent pas à établir les horaires.
-- Les fichiers `devanture-*.webp` sont des dérivés optimisés de la photo originale fournie. `ambiance.webp` vient du premier ZIP ; c’est une illustration, identifiée comme telle. Aucun droit de réutilisation de la photographie n’est concédé par ce dépôt.
+- Les fichiers `devanture-*.webp` et `interieur.webp` sont des versions optimisées des photographies fournies. Aucun droit de réutilisation des photographies n’est concédé par ce dépôt.
 
 ## Domaine piccasainbrieuc.fr : plan de raccordement
 

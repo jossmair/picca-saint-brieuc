@@ -14,3 +14,31 @@ footer{background:var(--black)}.foot{min-height:110px;padding-block:1.35rem}.foo
 .story-inner{padding-block:4.5rem}
 .story-copy{max-width:min(43%,390px)}
 @media(max-width:700px){.story{min-height:0;align-items:end}.story-image{width:100%;height:clamp(255px,72vw,470px);inset:0 0 auto;object-position:54% 54%}.story:after{inset:0 0 auto;height:clamp(255px,72vw,470px);background:linear-gradient(0deg,var(--ink),#101b187a 22%,transparent 52%)}.story-inner{padding-top:clamp(228px,65vw,420px);padding-bottom:2.9rem}.story-copy{max-width:38ch}}
+
+.practical-a{display:grid;align-items:center;min-height:clamp(425px,47vw,650px);padding-block:3.375rem;background:#191e16 linear-gradient(90deg,#0e18119e,#0e18112e 68%,#0e181105);background-image:linear-gradient(90deg,#0e18119e,#0e18112e 68%,#0e181105),url('assets/fond-pub-anglais.webp');background-size:cover;background-position:center 55%;border-top:1px solid var(--line)}
+.practical-a .panel{max-width:670px;color:#fff5e3;background:#193329f5;border:1px solid #6b8f79;border-radius:13px;overflow:hidden;box-shadow:0 16px 55px #060e09a8}
+.practical-a .head{padding:21px 21px 15px}
+.practical-a h2{font:500 clamp(32px,5.5vw,52px)/1.07 Georgia,serif;letter-spacing:-.043em}
+.practical-a .content{display:grid}
+.practical-a .hours,.practical-a .where{min-width:0;margin:0;padding:16px 21px 18px;scroll-margin-top:12px}
+.practical-a .where{border-top:1px solid #507463}
+.practical-a svg{width:20px;height:20px;flex:none}
+.practical-a .eyebrow{display:flex;align-items:center;gap:7px;color:#a9e3ce;font-size:13px;font-weight:750;margin:0 0 10px}
+.practical-a .schedule{font-size:14px;margin:0}
+.practical-a .schedule .row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:37px;padding:0;border:0}
+.practical-a .schedule .row+.row{border-top:1px solid #507463}
+.practical-a dd{margin:0;font-weight:750;white-space:nowrap;letter-spacing:.01em}
+.practical-a .closed dd,.practical-a .note{color:#b8c9bf}
+.practical-a .note{font-size:12px;line-height:1.55;margin:8px 0 0}
+.practical-a address{font-style:normal;line-height:1.4;margin:0 0 12px}
+.practical-a address b{font-size:19px;font-weight:740;display:block}
+.practical-a address span{font-size:14px;color:#b8c9bf}
+.practical-a .buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.practical-a .practical-button{min-height:45px;padding:8px;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid #507463;border-radius:8px;font-size:13px;font-weight:740;white-space:nowrap;text-decoration:none}
+.practical-a .practical-button:hover{text-decoration:underline}
+.practical-a .practical-button svg{width:16px;height:16px}
+.practical-a .directions{background:#a9e3ce;color:#172c24;border-color:transparent}
+.practical-a .practical-phone{display:inline-flex;align-items:center;min-height:24px;font-size:13px;color:#b8c9bf;margin-top:8px}
+@media(min-width:650px){.practical-a .content{grid-template-columns:1fr 1fr}.practical-a .head{padding:28px 30px 12px}.practical-a .hours,.practical-a .where{padding:20px 30px 26px}.practical-a .where{border-top:0;border-left:1px solid #507463}}
+@media(max-width:649px){.practical-a{min-height:0;padding:105px 0 26px;background-position:72% center;background-image:linear-gradient(180deg,#10191216,#111e15a6 56%,#101912c9),url('assets/fond-pub-anglais.webp')}.practical-a>.wrap{width:min(440px,calc(100% - 36px));margin-inline:auto}}
+@media(max-width:350px){.practical-a>.wrap{width:calc(100% - 26px)}.practical-a .head,.practical-a .hours,.practical-a .where{padding-inline:16px}.practical-a .practical-button{font-size:12px}.practical-a .schedule{font-size:13px}}

@@ -120,3 +120,17 @@ footer{background:var(--black)}.foot{min-height:110px;padding-block:1.35rem}.foo
  .hero .facade{mask-image:linear-gradient(90deg,transparent 0%,transparent 9%,#0003 20%,#000 43%,#000 98%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 3%,#000 87%,transparent 100%);mask-composite:intersect}
 }
 .story:before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(100%,1180px);height:1px;background:linear-gradient(90deg,transparent 0%,#c6a87555 12%,#d1b2789c 50%,#c6a87555 88%,transparent 100%);pointer-events:none;z-index:1}
+
+/* Filet de laiton commun à toutes les grandes transitions. */
+:root{--section-divider:linear-gradient(90deg,transparent 0%,#c6a87555 12%,#d1b2789c 50%,#c6a87555 88%,transparent 100%)}
+header{border-bottom:0}
+header:after,.story:before,.visit-info:before,footer:before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(100%,1180px);height:1px;background:var(--section-divider);pointer-events:none;z-index:1}
+header:after{top:auto;bottom:0}
+.visit-info,footer{position:relative}
+.visit-info .visit-inner{border-top:0}
+@media(max-width:700px){
+ .hero-inner{padding-top:clamp(198px,60vw,420px)}
+ .hero .tag{display:block;background:none;padding:0;border-radius:0;box-shadow:none;color:#fff4dc;text-shadow:0 2px 5px #06120d,0 0 12px #06120dd9;font-size:clamp(.9rem,3.8vw,1.04rem);font-weight:850;letter-spacing:.075em;margin-bottom:.75rem}
+ .visit-access{border-top:0;position:relative}
+ .visit-access:before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:var(--section-divider);pointer-events:none}
+}

@@ -352,3 +352,7 @@ body{font-family:var(--pub-serif);font-size:1.15rem;font-weight:500;line-height:
 
 /* Titre des infos pratiques centré. */
 .visit-info h2{text-align:center}
+
+/* Chiffres droits, de pleine hauteur : le 1 ne ressemble plus à un i. */
+body,.hero-text,.visit-info .phone,.visit-times dd{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.visit-info .phone,.visit-times dd{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}

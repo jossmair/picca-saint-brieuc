@@ -350,5 +350,5 @@ body{font-family:var(--pub-serif);font-size:1.15rem;font-weight:500;line-height:
  .visit-info .visit-inner{padding-top:2rem}
 }
 
-/* Aligner le titre des infos pratiques avec celui du pub. */
-.visit-info h2{text-align:left}
+/* Titre des infos pratiques centré. */
+.visit-info h2{text-align:center}

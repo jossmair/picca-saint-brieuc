@@ -370,5 +370,6 @@ body,.hero-text,.visit-info .phone,.visit-times dd{font-variant-numeric:lining-n
 .visit-times div:first-child dd time{font:inherit;white-space:nowrap}
 .visit-times div:first-child dd time span{font-size:.77em;font-weight:500;vertical-align:baseline}
 
-/* Centrer le titre de la présentation du pub dans son bloc. */
-.story h2{text-align:center}
+/* Titre du pub aligné à gauche sur PC, centré sur mobile. */
+.story h2{text-align:left}
+@media(max-width:700px){.story h2{text-align:center}}

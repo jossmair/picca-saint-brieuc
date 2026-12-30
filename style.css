@@ -274,3 +274,28 @@ header .logo .brand-wordmark{width:clamp(140px,14vw,176px)}
 @media(max-width:365px){.navlinks a{font-size:.82rem}}
 
 .visit-info .phone,.visit-times dd{font-variant-numeric:lining-nums tabular-nums}
+
+/* Typographie d'un pub soigné : sérifs fins, casse naturelle, sans effet vieilli. */
+@font-face{font-family:"Cormorant Garamond";src:url("assets/cormorant-garamond.woff") format("woff");font-weight:300 700;font-style:normal;font-display:swap}
+:root{--pub-serif:"Cormorant Garamond",Georgia,"Times New Roman",serif}
+body{font-family:var(--pub-serif);font-size:1.15rem;font-weight:500;line-height:1.5}
+.story h2,.visit-info h2,.info h1,.info h2{font-family:var(--pub-serif);font-weight:600;letter-spacing:-.025em;line-height:1.04;text-shadow:none}
+.story h2{font-size:clamp(3.1rem,5.6vw,5.1rem)}
+.visit-info h2{font-size:clamp(2.7rem,4.55vw,4.25rem)}
+.hero .tag{font-family:var(--pub-serif);font-weight:700;letter-spacing:.13em;font-size:clamp(1rem,1.4vw,1.17rem)}
+.hero-text{font-family:var(--pub-serif);font-size:clamp(1.38rem,2.65vw,2.1rem);font-weight:500;line-height:1.17;letter-spacing:0;max-width:min(100%,40ch)}
+.navlinks a{font-family:var(--pub-serif);font-size:1.25rem;font-weight:600;letter-spacing:.015em}
+.actions .button{font-family:var(--pub-serif);font-weight:700;font-size:1.12rem;letter-spacing:.025em}
+.story-copy>.story-intro{font-size:1.2rem;font-weight:500;line-height:1.4}
+.story-features strong{font-family:var(--pub-serif);font-size:clamp(1.27rem,2vw,1.56rem);font-weight:650;letter-spacing:0}
+.story-features span{font-size:1.12rem;line-height:1.35;font-weight:500}
+.visit-info h3{font-family:var(--pub-serif);font-size:1.35rem;font-weight:650;letter-spacing:.01em}
+.visit-info address strong,.visit-info .phone,.visit-times div:first-child dd{font-family:var(--pub-serif);font-size:clamp(1.55rem,2.25vw,1.95rem);font-weight:650}
+.visit-info address span,.visit-times div:first-child dt{font-size:1.12rem;font-weight:500}
+.visit-times .closed{font-size:1.02rem}
+.visit-info .note{font-size:.92rem;font-weight:500;line-height:1.35}
+.foot>a:last-child{font-family:var(--pub-serif);font-weight:600;font-size:1.05rem}
+.foot p{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:.73rem}
+@media(max-width:850px) and (min-width:701px){.visit-info h3{font-size:1.15rem}.visit-info address strong,.visit-info .phone,.visit-times div:first-child dd{font-size:1.42rem}}
+@media(max-width:700px){.navlinks a{font-size:clamp(.94rem,3.8vw,1.15rem);letter-spacing:0}.hero .tag{font-size:clamp(.96rem,3.9vw,1.13rem)}.hero-text{max-width:100%;font-size:clamp(1.38rem,5.1vw,1.8rem)}.story h2{font-size:clamp(2.95rem,11vw,4.2rem)}.story-copy>.story-intro{font-size:1.15rem}.story-features strong{font-size:1.42rem}.story-features span{font-size:1.09rem}.visit-info h3{font-size:1.3rem}.visit-info address strong,.visit-info .phone,.visit-times div:first-child dd{font-size:1.85rem}.foot>a:last-child{font-size:.97rem}}
+@media(max-width:365px){.navlinks a{font-size:.93rem}.actions .button{font-size:.98rem}}

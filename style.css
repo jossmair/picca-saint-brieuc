@@ -377,3 +377,13 @@ body,.hero-text,.visit-info .phone,.visit-times dd{font-variant-numeric:lining-n
 /* Un peu de vide entre les infos pratiques et le footer. */
 .visit-info{padding-bottom:clamp(3rem,5vw,4.6rem)}
 @media(max-width:700px){.visit-info{padding-bottom:4.5rem}}
+
+/* Actualités du Picca : accès Facebook direct, sans widget ni traceur intégré. */
+.visit-social{margin:clamp(1.6rem,3vw,2.4rem) 0 0;text-align:center}
+.facebook-news{display:inline-flex;align-items:center;justify-content:center;gap:.62rem;min-height:44px;max-width:100%;padding:.4rem .8rem;color:#efd4a1;font:600 1.23rem/1.2 var(--pub-serif);text-decoration:none;border-radius:6px;transition:color .18s ease,background .18s ease}
+.facebook-news>svg:first-child{width:26px;height:26px;flex:none}
+.facebook-news .social-arrow{width:16px;height:16px;flex:none;opacity:.8}
+.facebook-news:is(:hover,:focus-visible){color:#fff2d9;background:#d9b77d12;text-decoration:none}
+.facebook-news:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:.2em}
+.facebook-news:focus-visible{outline:2px solid #efd4a1;outline-offset:3px}
+@media(max-width:700px){.visit-social{margin-top:1.35rem}.facebook-news{font-size:1.14rem}.facebook-news>svg:first-child{width:24px;height:24px}}

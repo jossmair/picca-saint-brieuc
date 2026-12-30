@@ -1,15 +1,33 @@
 .hero .tag {font-size:clamp(.8rem,1.15vw,1rem);color:#e8c78c}
 .hero .hero-text {font-size:clamp(1.25rem,2.1vw,2rem);line-height:1.35;letter-spacing:0;max-width:none}
 .hero-text span {font-size:.89em;color:#e9dfcc}
-.opening {display:inline-flex;align-items:center;gap:.72em;margin-top:1.25rem;color:#fcf1d9;font:500 .94rem/1.5 system-ui,sans-serif;text-decoration:none}
-.opening::before {content:"";width:.55em;height:.55em;border-radius:50%;background:#dfb971;box-shadow:0 0 0 4px #dfb97120}
-.opening.open::before {background:#84e4a5;box-shadow:0 0 0 4px #84e4a51c,0 0 14px #84e4a555}
-.opening:hover {text-decoration:underline;text-underline-offset:4px}
+/* Montre de gousset et filet de laiton */
+.opening {
+ --metal:#edbf72;
+ display:flex;align-items:center;width:fit-content;max-width:100%;
+ gap:.48em;margin-top:1.05rem;min-height:44px;
+ font:italic 400 clamp(1.35rem,1.95vw,1.85rem)/1.25 "Lobster Two",Georgia,serif;
+ color:#ffdda0;text-decoration:none;text-shadow:0 2px 4px #07110e;
+}
+.opening.open {--metal:#92dfad;color:#c1f3cf}
+.opening svg {width:1.34em;height:1.55em;flex:none;color:var(--metal);filter:drop-shadow(0 1px 3px #0007)}
+.opening::after {
+ content:"";width:2.55em;height:.32em;min-width:.5em;
+ background:linear-gradient(90deg,currentColor,transparent) right center/calc(100% - .45em) 1px no-repeat,
+ linear-gradient(45deg,transparent 25%,currentColor 25% 75%,transparent 75%) left center/.32em .32em no-repeat;
+ color:var(--metal);clip-path:polygon(0 50%,.16em 0,.32em 50%,.4em 0,100% 0,100% 100%,.4em 100%,.32em 50%,.16em 100%);
+}
+.opening:is(:hover,:focus-visible) {color:#fff3d8}
+@media(prefers-reduced-motion:no-preference){
+ .opening .minute {transform-origin:18px 24px;animation:wind 1.65s .32s cubic-bezier(.22,.7,.25,1) backwards}
+ .opening:hover .minute {animation:none}
+}
+@keyframes wind {from {transform:rotate(-360deg)}}
 .hero .actions {margin-top:1.55rem}
 @media(max-width:700px){
  .hero .hero-text {font-size:clamp(1rem,4.76vw,1.55rem)}
  .hero .tag {font-size:clamp(.72rem,3.35vw,.96rem)}
- .opening {font-size:clamp(.79rem,3.55vw,.95rem);margin-top:1rem}
+ .opening {font-size:clamp(1.15rem,5.4vw,1.55rem);margin-top:.7rem}
  .hero .actions {margin-top:1.2rem;gap:.6rem}
  .hero .actions .button {font-size:clamp(.9rem,4.1vw,1.1rem);padding-inline:.65rem;min-height:46px}
 }

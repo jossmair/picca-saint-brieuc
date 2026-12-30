@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45 18 1010 250" fill="none">
+<title>Le Picca</title>
+<desc>Lettrage vectoriel retracé sur la photo redressée de l'enseigne du pub.</desc>
+<defs><linearGradient id="silver" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#f8f6e8"/><stop offset="1" stop-color="#d6e3de"/></linearGradient>
+<g id="lettering" fill-rule="evenodd">
+<!-- L et sa signature en volute : la longue barre est celle du fronton, pas une police italique. -->
+<path d="M53 30H83L92 43H84L84 154C116 153 149 175 190 185C236 197 273 196 311 179C277 203 237 211 192 204C149 200 112 176 78 170L63 173L67 160V45Z"/>
+<!-- E court, avec empattements découpés. -->
+<path d="M142 31H222L246 61V84L225 62L218 45H170V90H220L234 80V115L220 103H170V152H223L235 137L247 162H146L155 148V44Z"/>
+<!-- P avec contreforme rectangulaire et pied séparé par la volute. -->
+<path d="M229 30H368Q389 30 389 54V135Q389 154 369 154H295V180L255 188V44ZM295 45H333Q346 45 346 57V130Q346 143 333 143H295Z"/>
+<path d="M296 190L300 241L317 259H246L259 242V210Q280 204 296 190Z"/>
+<!-- I : deux éperons triangulaires au milieu, empattements chanfreinés. -->
+<path d="M410 30H482L465 49V137L481 147L465 156V241L481 259H414L428 241V158L414 147L428 139V48Z"/>
+<!-- Les C du fronton : carrés, fendus au centre et munis d'un éperon latéral. -->
+<path id="c" d="M545 30H638Q660 30 660 52V105H602L617 87V56Q617 44 605 44H579Q565 44 565 57V141L579 148L565 157V230Q565 243 578 243H607Q619 243 619 230V182H660V239Q660 259 638 259H545Q522 259 522 237V159L506 150L522 141V52Q522 30 545 30Z"/>
+<use href="#c" transform="translate(180 -2)"/>
+<!-- A : pointe plate, éperons, contreforme triangulaire, barre et pieds en biseau. -->
+<path d="M917 25H1000L985 46L1007 137L1024 145L1010 153L1033 241L1049 258H970L987 241L979 203H912L899 241L913 258H862L881 241L906 153L890 145L911 137L934 45ZM951 58L916 189H976Z"/>
+</g></defs>
+<use href="#lettering" transform="translate(0 3)" fill="#72918b" opacity=".8"/>
+<use href="#lettering" fill="url(#silver)"/>
+</svg>

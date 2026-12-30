@@ -349,3 +349,6 @@ body{font-family:var(--pub-serif);font-size:1.15rem;font-weight:500;line-height:
  .story-inner{padding-bottom:2.2rem}
  .visit-info .visit-inner{padding-top:2rem}
 }
+
+/* Aligner le titre des infos pratiques avec celui du pub. */
+.visit-info h2{text-align:left}

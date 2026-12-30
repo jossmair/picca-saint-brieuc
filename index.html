@@ -18,7 +18,9 @@
 {"@context":"https://schema.org","@type":"BarOrPub","name":"Le Picca","alternateName":"Le Piccadilly","sameAs":["https://www.facebook.com/piccadilly.saintbrieuc/"],"url":"https://jossmair.github.io/picca-saint-brieuc/","image":"https://jossmair.github.io/picca-saint-brieuc/assets/devanture-768.webp","telephone":"+33296333709","address":{"@type":"PostalAddress","streetAddress":"8 rue Michelet","postalCode":"22000","addressLocality":"Saint-Brieuc","addressCountry":"FR"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"18:00","closes":"01:00"}}
 </script>
 <link rel="stylesheet" href="accueil.css?v=espace5">
-<script defer src="horaires.js?v=montre"></script>
+<script defer src="horaires.js?v=feries"></script>
+<link rel="stylesheet" href="sessions.css">
+<script defer src="sessions.js"></script>
 </head>
 <body id="accueil">
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -39,7 +41,7 @@
  <path d="M18 12v1.6M30 24h-1.6M18 36v-1.6M6 24h1.6"/>
  <path d="M18 24l-5.8-3.5" stroke-width="2"/><path class="minute" d="M18 24l7-6.5"/>
  <circle cx="18" cy="24" r="1.2" fill="currentColor"/>
-</svg><span role="status">Voir les horaires</span></a>
+</svg><span><span role="status">Voir les horaires</span><small class="call-hint" hidden>Appeler le Picca ↗</small></span></a>
 <div class="actions"><a class="button outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=8%20rue%20Michelet%2C%2022000%20Saint-Brieuc"><svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.1 7-13a7 7 0 1 0-14 0c0 6.9 7 13 7 13Z"/><circle cx="12" cy="9" r="2.6"/></svg><span>Itinéraire</span></a><a class="button outline" href="#horaires"><svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span>Horaires</span></a></div>
 </div></div>
 </section>
@@ -49,10 +51,27 @@
 <li><div><strong>Grande terrasse</strong><span>À l’arrière, pour se retrouver entre amis.</span></div></li>
 <li><div><strong>Matchs en direct</strong><span>Ligue des champions, rugby...</span></div></li>
 <li><div><strong>Fléchettes</strong><span>Deux cibles à disposition pour jouer.</span></div></li>
-<li><div><strong>Musique et soirées</strong><span>Sessions de musique irlandaise chaque troisième vendredi du mois. Concerts et soirées DJ.</span></div></li>
+<li><div><strong>Musique et soirées</strong><span>Concerts, sessions irlandaises et soirées DJ.</span></div></li>
 </ul></div></div>
 <img class="story-image" src="assets/interieur.webp?v=serveur-original-20261230" alt="L’intérieur du Picca, avec son comptoir, ses murs en pierre et ses guirlandes" width="900" height="1200" loading="lazy">
 </section>
+<section class="irish" aria-labelledby="irish-title">
+<div class="wrap session">
+<svg class="harp" aria-hidden="true" viewBox="0 0 180 180" fill="none" stroke="currentColor">
+<circle cx="90" cy="90" r="85"/><circle cx="90" cy="90" r="80" stroke-dasharray="1 4" stroke-width="2"/>
+<path d="M22 90Q22 38 78 22M158 90Q158 38 102 22M22 90Q22 142 78 158M158 90Q158 142 102 158" opacity=".55"/>
+<path fill="currentColor" d="M90 14l5 6-5 6-5-6zm0 140 5 6-5 6-5-6zM14 90l6-5 6 5-6 5zm140 0 6-5 6 5-6 5z"/>
+<g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M51 47C65 32 85 76 111 53C137 29 147 64 129 65C119 65 119 52 127 54Q131 55 128 59M51 47Q60 53 60 65Q71 62 80 66C104 78 117 54 123 67L91 128Q83 139 71 138L68 143H115L110 137H99L134 65"/>
+<path d="M54 50C41 71 48 110 75 137L84 133Q51 95 60 65M59 48C82 52 90 81 120 52M88 137L126 68M52 62Q45 101 79 135"/>
+<path stroke-width="1.2" d="M65 65v36m7-36v50m7-48v59m7-56v60m7-59v52m7-53v40m7-43v30m7-33v20"/>
+</g></svg>
+<div class="session-copy"><h2 id="irish-title">Les soirées irlandaises</h2>
+<p>Chaque troisième vendredi du mois, la musique irlandaise s’invite au Picca.</p></div>
+<div class="next"><span id="when">Prochaine session</span>
+<time id="session-date">Troisième vendredi du mois</time>
+<a class="button outline" href="https://www.facebook.com/piccadilly.saintbrieuc/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.5" fill="currentColor"/><path fill="#14251b" d="M13.55 23.4v-9.82h3.3l.49-3.85h-3.79V7.28c0-1.11.31-1.87 1.9-1.87h2.03V1.97a27 27 0 0 0-2.96-.15c-2.93 0-4.95 1.81-4.95 5.13v2.78H6.24v3.85h3.33v9.82z"/></svg><span>Voir le programme sur Facebook</span></a>
+</div></div></section>
 <section class="visit-info" aria-labelledby="titre-infos">
 <div class="wrap visit-inner">
 <h2 id="titre-infos">Infos pratiques</h2>
@@ -79,5 +98,9 @@
 </div>
 </section>
 </main>
-<footer><div class="wrap foot"><a class="logo" href="#accueil"><img class="brand-mark" src="assets/logo-picca.webp" width="512" height="482" alt=""> <img class="brand-wordmark" src="assets/picca-fronton.svg?v=fronton-droit" width="1010" height="250" alt="Le Picca"></a><p>L’abus d’alcool est dangereux pour la santé. À consommer avec modération.</p><a href="mentions.html">À propos du site</a></div></footer>
+<footer><div class="wrap foot"><a class="logo" href="#accueil"><img class="brand-mark" src="assets/logo-picca.webp" width="512" height="482" alt=""> <img class="brand-wordmark" src="assets/picca-fronton.svg?v=fronton-droit" width="1010" height="250" alt="Le Picca"></a><p>L’abus d’alcool est dangereux pour la santé. À consommer avec modération.</p><div class="community">
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Piccadilly+8+rue+Michelet+Saint-Brieuc" aria-label="Avis Google du Piccadilly, 4,7 sur 5. Rechercher sur Google Maps">
+<b>4,7</b><span class="stars" aria-hidden="true">★★★★★</span> Avis Google</a>
+<a href="https://www.facebook.com/piccadilly.saintbrieuc/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.5" fill="currentColor"/><path fill="#14251b" d="M13.55 23.4v-9.82h3.3l.49-3.85h-3.79V7.28c0-1.11.31-1.87 1.9-1.87h2.03V1.97a27 27 0 0 0-2.96-.15c-2.93 0-4.95 1.81-4.95 5.13v2.78H6.24v3.85h3.33v9.82z"/></svg>Facebook</a></div><a href="mentions.html">À propos du site</a></div></footer>
 </body></html>
+

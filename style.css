@@ -48,7 +48,7 @@ footer{background:var(--black)}.foot{min-height:110px;padding-block:1.35rem}.foo
 .logo .brand-wordmark{display:block;width:clamp(112px,14vw,157px);height:auto;flex:none}
 .hero-title{line-height:1;letter-spacing:normal;max-width:620px}
 .hero-title img{width:100%;height:auto;filter:drop-shadow(0 3px 4px #0007)}
-.hero .tag{color:var(--brass-light);letter-spacing:.18em}
+.hero .tag{color:#fff2d9;font-size:clamp(.86rem,1.35vw,1.03rem);letter-spacing:.09em;line-height:1.35;font-weight:800}
 .hero-text{margin-top:1.55rem}
 .actions{gap:.9rem}
 .actions .button{position:relative;isolation:isolate;min-height:53px;padding:.8rem 1.15rem;gap:.68rem;border:1px solid var(--brass);border-radius:8px 8px 8px 8px;background:linear-gradient(180deg,#244638,#10281f);color:#fff2d9;font:700 .94rem/1.2 var(--serif);letter-spacing:.045em;box-shadow:0 3px 0 #715831,0 6px 12px #0005,inset 0 1px 0 #ffe2aa50;text-shadow:0 1px 2px #0008;transition:background .18s ease,transform .18s ease,box-shadow .18s ease}
@@ -79,3 +79,6 @@ footer{background:var(--black)}.foot{min-height:110px;padding-block:1.35rem}.foo
 }
 @media(max-width:365px){.logo .brand-mark{width:30px;height:30px}.logo .brand-wordmark{width:77px}.navlinks a{font-size:.7rem}.actions{gap:.6rem}.actions .button{padding:.65rem .75rem;font-size:.86rem}}
 @media(prefers-reduced-motion:reduce){.actions .button{transition:none}}
+
+/* Lisibilité du sous-titre sur la photographie (mobile). */
+@media(max-width:700px){.hero .tag{display:inline-block;background:#0b1713f5;border-radius:4px;padding:.4em .65em;color:#fff4dc;font-size:clamp(.86rem,3.8vw,1.04rem);letter-spacing:.065em;margin-bottom:.75rem;box-shadow:0 2px 8px #0005}}

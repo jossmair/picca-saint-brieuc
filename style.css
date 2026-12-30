@@ -42,3 +42,40 @@ footer{background:var(--black)}.foot{min-height:110px;padding-block:1.35rem}.foo
 @media(max-width:700px){.story:after{background:linear-gradient(0deg,var(--ink),#101b187a 22%,transparent 52%)}.story-inner{padding-bottom:1.75rem}.visit-columns{grid-template-columns:1fr;gap:1.5rem}.visit-access{border-top:1px solid #b5c8bb30;padding-top:1.15rem}}
 
 .button-arrow{width:1em;height:1em;flex:none}
+
+/* Lettrage du véritable fronton et plaques de pub. */
+:root{--brass:#d2ae73;--brass-light:#f1d6a0;--pub-green:#193c32}
+.logo .brand-wordmark{display:block;width:clamp(112px,14vw,157px);height:auto;flex:none}
+.hero-title{line-height:1;letter-spacing:normal;max-width:620px}
+.hero-title img{width:100%;height:auto;filter:drop-shadow(0 3px 4px #0007)}
+.hero .tag{color:var(--brass-light);letter-spacing:.18em}
+.hero-text{margin-top:1.55rem}
+.actions{gap:.9rem}
+.actions .button{position:relative;isolation:isolate;min-height:53px;padding:.8rem 1.15rem;gap:.68rem;border:1px solid var(--brass);border-radius:8px 8px 8px 8px;background:linear-gradient(180deg,#244638,#10281f);color:#fff2d9;font:700 .94rem/1.2 var(--serif);letter-spacing:.045em;box-shadow:0 3px 0 #715831,0 6px 12px #0005,inset 0 1px 0 #ffe2aa50;text-shadow:0 1px 2px #0008;transition:background .18s ease,transform .18s ease,box-shadow .18s ease}
+.actions .button:before{content:"";position:absolute;inset:4px;pointer-events:none;border:1px solid #d2ae7360;border-radius:4px;z-index:-1}
+.actions .button.primary{background:linear-gradient(180deg,#355545,#183c2c);border-color:#e5c28a}
+.actions .button.outline{background:linear-gradient(180deg,#172e27,#0e201a);border-color:#ac8b5a}
+.actions .button:hover{background:#3b5a49;text-decoration:none;transform:translateY(-2px);box-shadow:0 5px 0 #715831,0 8px 15px #0005,inset 0 1px 0 #ffe2aa50}
+.actions .button:active{transform:translateY(2px);box-shadow:0 1px 0 #715831,0 2px 6px #0005}
+.pub-icon{width:1.25rem;height:1.25rem;flex:none;color:var(--brass-light)}
+.visit-info .actions .button{min-height:45px;padding:.6rem 1rem}
+@media(min-width:701px){
+ .hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch;min-height:0;background:radial-gradient(ellipse at 75% 45%,#152c24 0%,#101b18 45%,#0b1713 78%)}
+ .hero .facade{position:relative;inset:auto;grid-area:1/2;display:flex;align-items:center;justify-content:center;align-self:stretch;width:100%;height:clamp(470px,84svh,820px);z-index:0}
+ .hero .facade img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+ .hero:after{display:none}
+ .hero-inner{grid-area:1/1;align-self:center;justify-self:end;width:100%;max-width:680px;margin:0;padding:clamp(2rem,4vw,4rem) clamp(1.3rem,3vw,3rem) clamp(2rem,4vw,4rem) clamp(1.75rem,4vw,4rem)}
+ .hero-title{max-width:620px}
+ .hero-text{max-width:none;font-size:clamp(1.25rem,2.4vw,2rem)}
+}
+@media(max-width:700px){
+ .logo .brand-wordmark{width:clamp(82px,24vw,125px)}
+ .logo{gap:.28rem}
+ .navlinks{gap:clamp(.4rem,2.5vw,.9rem)}
+ .navlinks a{font-size:.76rem}
+ .hero-title{width:min(100%,520px)}
+ .hero-text{margin-top:1.05rem}
+ .actions .button{padding:.75rem .95rem;min-height:50px}
+}
+@media(max-width:365px){.logo .brand-mark{width:30px;height:30px}.logo .brand-wordmark{width:77px}.navlinks a{font-size:.7rem}.actions{gap:.6rem}.actions .button{padding:.65rem .75rem;font-size:.86rem}}
+@media(prefers-reduced-motion:reduce){.actions .button{transition:none}}

@@ -340,3 +340,11 @@ body{font-family:var(--pub-serif);font-size:1.15rem;font-weight:500;line-height:
 /* Aucune séparation interne aux infos pratiques ; filets de transition entre sections conservés. */
 .visit-info .visit-columns>div+div{border-left:0!important;border-top:0!important}
 .visit-info .visit-columns>div+div:before,.visit-info .visit-hours:after{display:none!important}
+
+/* Entre Le pub et les infos : une ponctuation de laiton, sans barre horizontale. */
+.visit-info:before{width:45px;height:9px;top:-4px;left:50%;transform:translateX(-50%);background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 45 9'%3E%3Cpath d='M22.5 0 27 4.5 22.5 9 18 4.5Z' fill='%23c9a771'/%3E%3Cpath d='M9.5 2 12 4.5 9.5 7 7 4.5ZM35.5 2 38 4.5 35.5 7 33 4.5Z' fill='%23c9a771' opacity='.55'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.88}
+@media(max-width:700px){
+ .story-inner{padding-bottom:1.4rem}
+ .visit-info .visit-inner{padding-top:1.45rem}
+ .visit-info h2{margin-bottom:.82rem}
+}

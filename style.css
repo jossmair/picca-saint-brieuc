@@ -363,3 +363,9 @@ body,.hero-text,.visit-info .phone,.visit-times dd{font-variant-numeric:lining-n
 .story h2{font-size:clamp(2.85rem,5.1vw,4.65rem)}
 .visit-info h2{font-size:clamp(2.2rem,4.1vw,3.8rem)}
 @media(max-width:700px){.story h2{font-size:clamp(2.65rem,9.5vw,3.65rem)}.visit-info h2{font-size:clamp(1.95rem,7.8vw,2.7rem)}}
+
+/* Horaires distinctifs et lisibles : chiffres droits, sans ambiguïté entre 1 et I. */
+@font-face{font-family:"Lora";src:url("assets/lora-horaires.ttf") format("truetype");font-weight:400 700;font-style:normal;font-display:swap}
+.visit-times div:first-child dd{font-family:"Lora",Georgia,serif;font-weight:600;font-style:normal;letter-spacing:0;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
+.visit-times div:first-child dd time{font:inherit;white-space:nowrap}
+.visit-times div:first-child dd time span{font-size:.77em;font-weight:500;vertical-align:baseline}

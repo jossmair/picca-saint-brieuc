@@ -50,3 +50,11 @@
 }
 .opening .call-hint:not([hidden]) {display:block;font:600 1rem/1.6 var(--pub-serif);color:#fff3dc;text-decoration:underline;text-underline-offset:.2em}
 .opening:has(.call-hint:not([hidden]))::after {display:none}
+
+@media (max-width: 700px) {
+  #pub .story-intro {
+    text-align: center;
+    margin-inline: auto;
+    text-wrap: balance;
+  }
+}

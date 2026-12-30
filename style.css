@@ -299,3 +299,36 @@ body{font-family:var(--pub-serif);font-size:1.15rem;font-weight:500;line-height:
 @media(max-width:850px) and (min-width:701px){.visit-info h3{font-size:1.15rem}.visit-info address strong,.visit-info .phone,.visit-times div:first-child dd{font-size:1.42rem}}
 @media(max-width:700px){.navlinks a{font-size:clamp(.94rem,3.8vw,1.15rem);letter-spacing:0}.hero .tag{font-size:clamp(.96rem,3.9vw,1.13rem)}.hero-text{max-width:100%;font-size:clamp(1.38rem,5.1vw,1.8rem)}.story h2{font-size:clamp(2.95rem,11vw,4.2rem)}.story-copy>.story-intro{font-size:1.15rem}.story-features strong{font-size:1.42rem}.story-features span{font-size:1.09rem}.visit-info h3{font-size:1.3rem}.visit-info address strong,.visit-info .phone,.visit-times div:first-child dd{font-size:1.85rem}.foot>a:last-child{font-size:.97rem}}
 @media(max-width:365px){.navlinks a{font-size:.93rem}.actions .button{font-size:.98rem}}
+
+/* Sur téléphone : horaires sur la largeur, adresse et contact côte à côte. */
+@media(max-width:700px){
+ .visit-info{padding-bottom:1.55rem}
+ .visit-info .visit-inner{padding-top:1.45rem}
+ .visit-info h2{font-size:clamp(2.15rem,8vw,3rem);margin-bottom:1.1rem}
+ .visit-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 0;align-items:stretch}
+ .visit-columns>div,.visit-columns>div:first-child,.visit-columns>div:last-child{padding:0 .55rem!important;min-width:0}
+ .visit-columns>div+div{padding-top:.2rem!important}
+ .visit-columns>div+div:before{display:none}
+ .visit-columns>.visit-hours{grid-column:1/-1;padding:0 0 .95rem!important;position:relative}
+ .visit-hours:after{content:"";position:absolute;bottom:0;left:0;right:0;height:1px;background:var(--section-divider)}
+ .visit-info h3{gap:.42rem;font-size:1.15rem;margin:0 0 .45rem;line-height:1.1}
+ .visit-info .info-picto{width:26px;height:26px;flex-basis:26px}
+ .visit-info .visit-times{max-width:330px}
+ .visit-times div:first-child,.visit-times .closed{flex-direction:row;justify-content:space-between;align-items:baseline;gap:.45rem;padding:.13rem 0;margin:0}
+ .visit-times div:first-child dd{order:0;font-size:1.45rem}
+ .visit-times div:first-child dt,.visit-times .closed{font-size:1.05rem}
+ .visit-times .closed dd::before{content:none}
+ .visit-info .note{font-size:.87rem;margin:.28rem 0 0;line-height:1.23}
+ .visit-columns>.visit-contact{border-left:1px solid #d5b77d42!important}
+ .visit-info address strong,.visit-info .phone{font-size:clamp(1.12rem,4.6vw,1.48rem);white-space:normal;line-height:1.12;margin:0}
+ .visit-info address span{font-size:clamp(.87rem,3.55vw,1.04rem);line-height:1.2;margin-top:.25rem}
+ .visit-info .phone{white-space:nowrap;max-width:100%;font-size:clamp(1.02rem,4.3vw,1.38rem)}
+ .visit-info .actions{padding-top:.55rem;margin-top:auto;width:100%;flex-wrap:nowrap}
+ .visit-info .actions .button{width:100%;min-width:0;min-height:44px;padding:.42rem .25rem;font-size:1.05rem;gap:.35rem}
+ .visit-info .actions .button .pub-icon{width:16px;height:16px;flex:0 0 16px}
+}
+@media(max-width:365px){
+ .visit-columns>div,.visit-columns>div:first-child,.visit-columns>div:last-child{padding-inline:.35rem!important}
+ .visit-info h3{font-size:1.05rem}
+ .visit-info .actions .button{font-size:.98rem}
+}

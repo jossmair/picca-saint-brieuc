@@ -75,19 +75,14 @@
 #horaires .interval {color:#dcba7b;font-weight:400}
 #horaires .note {max-width:none;text-wrap:balance}
 @media(min-width:1000px){
- .hero .tag {margin-bottom:clamp(1.6rem,4vh,2.3rem)}
- .hero .hero-text {margin-top:clamp(2rem,4.6vh,3rem);line-height:1.48}
- .hero .opening {margin-top:clamp(1.5rem,3.4vh,2.15rem)}
- .hero .actions {margin-top:clamp(1.85rem,4vh,2.5rem);gap:1.35rem}
+ .hero .tag {margin-bottom:clamp(1.95rem,4.6vh,2.8rem)}
+ .hero .hero-text {margin-top:clamp(2.3rem,5.3vh,3.35rem);line-height:1.48}
+ .hero .opening {margin-top:clamp(2rem,4.7vh,2.75rem)}
+ .hero .actions {margin-top:clamp(2.3rem,5.2vh,3rem);gap:1.35rem}
 }
 
-.hero .week {
- margin:.32rem 0 0;color:#ede4cf;
- font:500 clamp(1.1rem,1.55vw,1.38rem)/1.4 var(--pub-serif);
- animation-delay:.28s;
-}
-.week span {color:#ebc27a;margin-inline:.22em}
-.week time {font:500 .84em "Lora",Georgia,serif;color:#fff1cf}
-@media(max-width:700px){
- .hero .week {font-size:clamp(1rem,4.55vw,1.2rem);margin-top:.1rem}
+@media(max-width:999px){
+ .hero .hero-text {margin-top:1.55rem}
+ .hero .opening {margin-top:1.35rem}
+ .hero .actions {margin-top:1.65rem}
 }

@@ -151,3 +151,87 @@ header:after{top:auto;bottom:0}
 .story-features strong{display:block;font:600 clamp(1.07rem,1.8vw,1.35rem)/1.2 var(--serif);color:var(--cream);margin-bottom:.22rem}
 .story-features span{display:block;color:var(--muted);font-size:.92rem;line-height:1.45}
 @media(max-width:700px){.story-copy{max-width:100%}.story-copy>.story-intro{margin:.8rem 0 1.35rem;font-size:.96rem}.story-features{gap:1.02rem}.story-features strong{font-size:1.12rem}.story-features span{font-size:.9rem}}
+
+/* Caractère des enseignes anglaises : typographie traditionnelle, hébergée sur le site. */
+@font-face{font-family:"IM Fell English";src:url("assets/im-fell-english.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+:root{--pub-serif:"IM Fell English",Georgia,"Times New Roman",serif}
+.story h2,.visit-info h2{font-family:var(--pub-serif);font-weight:400;letter-spacing:-.012em;line-height:1.04}
+.story h2{font-size:clamp(3.1rem,5.7vw,5rem)}
+.story-features strong{font-family:var(--pub-serif);font-size:clamp(1.16rem,1.8vw,1.42rem);font-weight:400}
+.actions .button{font-family:var(--pub-serif);font-weight:400;letter-spacing:.025em;font-size:1.06rem}
+
+/* Le bandeau reprend le bois peint vert anglais du pub, sans modifier son enseigne. */
+header,footer{background-color:#14251b;background-image:linear-gradient(180deg,#07180d43,#081a13a6),url("assets/fond-header.webp");background-position:center;background-size:cover;background-repeat:no-repeat}
+header{box-shadow:0 3px 12px #0004}
+header:after,footer:before{width:100%;background:linear-gradient(90deg,transparent 0%,#c6a87566 12%,#efd3a7b3 50%,#c6a87566 88%,transparent 100%)}
+.navigation{min-height:74px}
+header .logo{gap:.65rem}
+header .logo .brand-mark{width:47px;height:44px}
+header .logo .brand-wordmark{width:clamp(140px,14vw,176px)}
+.navlinks{gap:clamp(1.15rem,2.4vw,2.6rem)}
+.navlinks a{position:relative;display:block;font:400 1.22rem/1.15 var(--pub-serif);letter-spacing:.04em;color:#fff2d9;text-shadow:0 1px 2px #041309;text-decoration:none;padding:.75em 0;transition:color .18s ease}
+.navlinks a:not(:first-child)::before{content:"";position:absolute;left:calc(clamp(1.15rem,2.4vw,2.6rem)/-2);top:50%;width:4px;height:4px;background:#d7ad6f;transform:translate(-50%,-50%) rotate(45deg);pointer-events:none}
+.navlinks a::after{content:"";position:absolute;bottom:.4em;left:0;right:0;height:1px;background:#eac48b;transform:scaleX(0);transition:transform .18s ease}
+.navlinks a:hover,.navlinks a:focus-visible{color:#f4d296}
+.navlinks a:hover::after,.navlinks a:focus-visible::after{transform:scaleX(1)}
+
+/* Informations équilibrées, chaque action directement sous son information. */
+.visit-info{padding-bottom:clamp(2rem,4vw,3.8rem)}
+.visit-info .visit-inner{padding-top:clamp(1.8rem,3.6vw,3.4rem)}
+.visit-info h2{font-size:clamp(2.5rem,4.4vw,3.95rem);text-align:center;margin-bottom:clamp(1.6rem,3.4vw,2.75rem)}
+.visit-columns{grid-template-columns:1.15fr 1fr 1fr;gap:0}
+.visit-columns>div{min-width:0;padding:0 clamp(1.2rem,2.8vw,3rem);display:flex;flex-direction:column}
+.visit-columns>div:first-child{padding-left:0}
+.visit-columns>div:last-child{padding-right:0}
+.visit-columns>div+div{border-left:1px solid #d5b77d42}
+.visit-info h3{margin:0 0 1.05rem;font:400 1.18rem/1.2 var(--pub-serif);text-transform:none;letter-spacing:.06em}
+.visit-info .info-picto{width:39px;height:39px;flex-basis:39px}
+.visit-times div{min-height:39px;padding:.45rem 0;font-size:.95rem}
+.visit-info address{margin:0 0 1rem}
+.visit-info address strong,.visit-info .phone{font:400 clamp(1.35rem,2.1vw,1.78rem)/1.2 var(--pub-serif);letter-spacing:0;color:var(--cream)}
+.visit-info .phone{display:block;min-height:0;text-decoration:none;width:max-content;max-width:100%;margin:0 0 1rem;padding:.1rem 0}
+.visit-info .phone:hover{text-decoration:underline;color:#f4d296}
+.visit-info .actions{margin-top:auto;padding-top:.7rem}
+.visit-info .actions .button{min-width:145px;justify-content:center}
+
+/* Pied de page discret, en harmonie avec le bandeau. */
+.foot{min-height:64px;padding-block:.7rem;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1.4rem}
+.foot .logo{gap:.45rem}
+.foot .logo .brand-mark{width:30px;height:30px}
+.foot .logo .brand-wordmark{width:112px}
+.foot p{margin:0;text-align:center;font-size:.73rem;line-height:1.5;color:#e2d9c7}
+.foot>a:last-child{font-family:var(--pub-serif);font-size:.92rem;color:#efd4a1;white-space:nowrap}
+.foot>a:last-child:hover{color:#fff2d9}
+
+@media(max-width:850px) and (min-width:701px){
+ .visit-columns{grid-template-columns:1.15fr 1fr .9fr}
+ .visit-columns>div{padding-inline:.85rem}
+ .visit-info h3{gap:.5rem;font-size:1.05rem}
+ .visit-info .info-picto{width:31px;height:31px;flex-basis:31px}
+ .visit-times div{font-size:.83rem}
+ .visit-info .actions .button{min-width:0}
+}
+@media(max-width:700px){
+ .navigation{min-height:65px;gap:.45rem}
+ header .logo{gap:.3rem}
+ header .logo .brand-mark{width:35px;height:35px}
+ header .logo .brand-wordmark{width:clamp(76px,24vw,119px)}
+ .navlinks{gap:clamp(.65rem,2vw,.95rem)}
+ .navlinks a{font-size:clamp(.8rem,3.6vw,1.02rem);letter-spacing:0}
+ .navlinks a:not(:first-child)::before{display:none}
+ .story h2{font-size:clamp(2.9rem,11vw,4.15rem)}
+ .story-features strong{font-size:1.25rem}
+ .visit-info h2{text-align:left;margin-bottom:1.25rem}
+ .visit-columns{grid-template-columns:1fr;gap:1.4rem}
+ .visit-columns>div{padding:0!important;border-left:none!important}
+ .visit-columns>div+div{position:relative;padding-top:1.25rem!important}
+ .visit-columns>div+div:before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:var(--section-divider)}
+ .visit-info h3{margin:0 0 .7rem}
+ .visit-info .actions{margin-top:0;padding-top:.25rem}
+ .visit-info .phone{margin-bottom:.55rem}
+ .foot{grid-template-columns:auto minmax(0,1fr);gap:.5rem .85rem;padding-block:.75rem;min-height:0}
+ .foot .logo{grid-column:1;grid-row:1}
+ .foot>a:last-child{grid-column:2;grid-row:1;justify-self:end;font-size:.88rem}
+ .foot p{grid-column:1/-1;grid-row:2;text-align:left;font-size:.7rem}
+}
+@media(max-width:365px){header .logo .brand-mark{width:28px;height:28px}header .logo .brand-wordmark{width:75px}.navlinks a{font-size:.83rem}.navlinks{gap:.55rem}}

@@ -336,3 +336,7 @@ body{font-family:var(--pub-serif);font-size:1.15rem;font-weight:500;line-height:
  .visit-info address span{font-size:.91rem}
  .visit-info .phone{font-size:1.1rem}
 }
+
+/* Aucune séparation interne aux infos pratiques ; filets de transition entre sections conservés. */
+.visit-info .visit-columns>div+div{border-left:0!important;border-top:0!important}
+.visit-info .visit-columns>div+div:before,.visit-info .visit-hours:after{display:none!important}

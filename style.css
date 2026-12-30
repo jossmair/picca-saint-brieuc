@@ -356,3 +356,10 @@ body{font-family:var(--pub-serif);font-size:1.15rem;font-weight:500;line-height:
 /* Chiffres droits, de pleine hauteur : le 1 ne ressemble plus à un i. */
 body,.hero-text,.visit-info .phone,.visit-times dd{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 .visit-info .phone,.visit-times dd{font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1}
+
+/* Signature des grands titres choisie par Josselin : un lettrage rétro et arrondi. */
+@font-face{font-family:"Lobster Two";src:url("assets/lobster-two-italic.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+.story h2,.visit-info h2,.info h1,.info h2{font-family:"Lobster Two",var(--pub-serif);font-style:italic;font-weight:400;letter-spacing:0;line-height:1.16}
+.story h2{font-size:clamp(2.85rem,5.1vw,4.65rem)}
+.visit-info h2{font-size:clamp(2.2rem,4.1vw,3.8rem)}
+@media(max-width:700px){.story h2{font-size:clamp(2.65rem,9.5vw,3.65rem)}.visit-info h2{font-size:clamp(1.95rem,7.8vw,2.7rem)}}

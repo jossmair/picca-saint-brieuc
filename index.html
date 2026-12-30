@@ -17,6 +17,8 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BarOrPub","name":"Le Picca","alternateName":"Le Piccadilly","url":"https://jossmair.github.io/picca-saint-brieuc/","image":"https://jossmair.github.io/picca-saint-brieuc/assets/devanture-768.webp","telephone":"+33296333709","address":{"@type":"PostalAddress","streetAddress":"8 rue Michelet","postalCode":"22000","addressLocality":"Saint-Brieuc","addressCountry":"FR"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"18:00","closes":"01:00"}}
 </script>
+<link rel="stylesheet" href="accueil.css">
+<script defer src="horaires.js"></script>
 </head>
 <body id="accueil">
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -28,10 +30,11 @@
 <section class="hero" aria-labelledby="titre">
 <picture class="facade"><source media="(max-width: 700px)" srcset="assets/devanture-768.webp"><img src="assets/devanture-1536.webp" alt="La devanture du Picca, avec son enseigne turquoise éclairée le soir" width="1536" height="2048" fetchpriority="high"></picture>
 <div class="wrap hero-inner"><div class="hero-copy">
-<p class="tag">Pub à Saint-Brieuc</p>
+<p class="tag">8 rue Michelet · Saint-Brieuc</p>
 <h1 id="titre" class="hero-title"><img src="assets/picca-fronton.svg?v=e-enseigne" width="1010" height="250" alt="Le Picca"></h1>
-<p class="hero-text">8 rue Michelet, Saint-Brieuc<br>Du mardi au samedi, de 18 h à 1 h.</p>
-<div class="actions"><a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=8%20rue%20Michelet%2C%2022000%20Saint-Brieuc"><svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.1 7-13a7 7 0 1 0-14 0c0 6.9 7 13 7 13Z"/><circle cx="12" cy="9" r="2.6"/></svg><span>Itinéraire</span></a><a class="button outline" href="#horaires"><svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span>Voir les horaires</span></a></div>
+<p class="hero-text">Votre pub anglais au cœur de Saint-Brieuc.<br><span>Bières, fléchettes et soirées entre amis.</span></p>
+<a class="opening" href="#horaires"><span role="status">Du mardi au samedi, de 18 h à 1 h</span></a>
+<div class="actions"><a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=8%20rue%20Michelet%2C%2022000%20Saint-Brieuc"><svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.1 7-13a7 7 0 1 0-14 0c0 6.9 7 13 7 13Z"/><circle cx="12" cy="9" r="2.6"/></svg><span>Itinéraire</span></a><a class="button outline" href="#pub"><svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg><span>Découvrir le pub</span></a></div>
 </div></div>
 </section>
 <section class="story" id="pub" aria-labelledby="titre-pub">

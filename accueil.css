@@ -1,0 +1,38 @@
+.hero .tag {font-size:clamp(.8rem,1.15vw,1rem);color:#e8c78c}
+.hero .hero-text {font-size:clamp(1.25rem,2.1vw,2rem);line-height:1.35;letter-spacing:0;max-width:none}
+.hero-text span {font-size:.89em;color:#e9dfcc}
+.opening {display:inline-flex;align-items:center;gap:.72em;margin-top:1.25rem;color:#fcf1d9;font:500 .94rem/1.5 system-ui,sans-serif;text-decoration:none}
+.opening::before {content:"";width:.55em;height:.55em;border-radius:50%;background:#dfb971;box-shadow:0 0 0 4px #dfb97120}
+.opening.open::before {background:#84e4a5;box-shadow:0 0 0 4px #84e4a51c,0 0 14px #84e4a555}
+.opening:hover {text-decoration:underline;text-underline-offset:4px}
+.hero .actions {margin-top:1.55rem}
+@media(max-width:700px){
+ .hero .hero-text {font-size:clamp(1rem,4.76vw,1.55rem)}
+ .hero .tag {font-size:clamp(.72rem,3.35vw,.96rem)}
+ .opening {font-size:clamp(.79rem,3.55vw,.95rem);margin-top:1rem}
+ .hero .actions {margin-top:1.2rem;gap:.6rem}
+ .hero .actions .button {font-size:clamp(.9rem,4.1vw,1.1rem);padding-inline:.65rem;min-height:46px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero .facade img {animation:approach 2.6s cubic-bezier(.2,.65,.25,1) both}
+ .hero-copy > * {animation:rise .75s cubic-bezier(.2,.7,.25,1) backwards}
+ .hero-copy h1 {animation-delay:.08s}
+ .hero-copy .hero-text {animation-delay:.16s}
+ .hero-copy .opening {animation-delay:.24s}
+ .hero-copy .actions {animation-delay:.32s}
+ .hero .outline svg {transition:transform .28s}
+ .hero .outline:hover svg {transform:translateY(3px)}
+}
+@keyframes rise {from {opacity:0;transform:translateY(12px)}}
+@keyframes approach {from {transform:scale(1.045)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero .hero-text {margin-bottom:0}
+@media(min-width:701px) and (max-width:900px){
+ .hero .hero-text {font-size:2.52vw}
+ .hero .actions {gap:.55rem}
+ .hero .actions .button {font-size:1rem;padding-inline:.72rem}
+}
+@media(max-width:700px){
+ .hero .tag {text-shadow:0 1px 3px #000,0 0 8px #000}
+ .hero:after {background:linear-gradient(0deg,#101b18 14%,#101b18e8 43%,#101b18bd 55%,transparent 80%)}
+}

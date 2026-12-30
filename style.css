@@ -300,35 +300,39 @@ body{font-family:var(--pub-serif);font-size:1.15rem;font-weight:500;line-height:
 @media(max-width:700px){.navlinks a{font-size:clamp(.94rem,3.8vw,1.15rem);letter-spacing:0}.hero .tag{font-size:clamp(.96rem,3.9vw,1.13rem)}.hero-text{max-width:100%;font-size:clamp(1.38rem,5.1vw,1.8rem)}.story h2{font-size:clamp(2.95rem,11vw,4.2rem)}.story-copy>.story-intro{font-size:1.15rem}.story-features strong{font-size:1.42rem}.story-features span{font-size:1.09rem}.visit-info h3{font-size:1.3rem}.visit-info address strong,.visit-info .phone,.visit-times div:first-child dd{font-size:1.85rem}.foot>a:last-child{font-size:.97rem}}
 @media(max-width:365px){.navlinks a{font-size:.93rem}.actions .button{font-size:.98rem}}
 
-/* Sur téléphone : horaires sur la largeur, adresse et contact côte à côte. */
+
+/* Mobile : trois lignes alignées, chaque action à droite de son information. */
 @media(max-width:700px){
- .visit-info{padding-bottom:1.55rem}
- .visit-info .visit-inner{padding-top:1.45rem}
- .visit-info h2{font-size:clamp(2.15rem,8vw,3rem);margin-bottom:1.1rem}
- .visit-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 0;align-items:stretch}
- .visit-columns>div,.visit-columns>div:first-child,.visit-columns>div:last-child{padding:0 .55rem!important;min-width:0}
- .visit-columns>div+div{padding-top:.2rem!important}
- .visit-columns>div+div:before{display:none}
- .visit-columns>.visit-hours{grid-column:1/-1;padding:0 0 .95rem!important;position:relative}
- .visit-hours:after{content:"";position:absolute;bottom:0;left:0;right:0;height:1px;background:var(--section-divider)}
- .visit-info h3{gap:.42rem;font-size:1.15rem;margin:0 0 .45rem;line-height:1.1}
- .visit-info .info-picto{width:26px;height:26px;flex-basis:26px}
- .visit-info .visit-times{max-width:330px}
- .visit-times div:first-child,.visit-times .closed{flex-direction:row;justify-content:space-between;align-items:baseline;gap:.45rem;padding:.13rem 0;margin:0}
- .visit-times div:first-child dd{order:0;font-size:1.45rem}
- .visit-times div:first-child dt,.visit-times .closed{font-size:1.05rem}
+ .visit-info{padding-bottom:1.25rem}
+ .visit-info .visit-inner{padding-top:1.3rem}
+ .visit-info h2{font-size:clamp(2rem,7.8vw,2.8rem);margin-bottom:.75rem;text-align:center}
+ .visit-info .visit-columns{display:grid;grid-template-columns:minmax(0,1fr);gap:0;max-width:480px}
+ .visit-info .visit-columns>div{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 86px;grid-template-rows:auto auto;column-gap:.6rem;row-gap:.1rem;align-items:start;justify-items:start;text-align:left;min-width:0;padding:.85rem 0 .85rem 35px!important;border:0!important}
+ .visit-info .visit-columns>div+div:before{content:"";display:block;position:absolute;inset:0 0 auto;height:1px;background:var(--section-divider);pointer-events:none}
+ .visit-info .visit-columns>div:first-child{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;padding-top:.45rem!important}
+ .visit-info .visit-columns>div:first-child:after{display:none}
+ .visit-info .visit-columns>div:last-child{padding-bottom:.3rem!important}
+ .visit-info h3{grid-column:1;grid-row:1;margin:0 0 .1rem;font-size:1.12rem;font-weight:650;line-height:1.18;justify-content:flex-start;letter-spacing:.025em}
+ .visit-info h3 .info-picto{position:absolute;top:.85rem;left:1px;width:25px;height:25px;flex:none}
+ .visit-info .visit-hours h3 .info-picto{top:.45rem}
+ .visit-info .visit-times{grid-column:1;grid-row:2;margin:0;max-width:none;width:100%}
+ .visit-times div:first-child,.visit-times .closed{flex-direction:row;justify-content:space-between;align-items:baseline;gap:.45rem;padding:.1rem 0;margin:0;line-height:1.23}
+ .visit-times div:first-child dt,.visit-times .closed{font-size:1.02rem}
+ .visit-times div:first-child dd{order:0;font-size:1.25rem;line-height:1.15}
  .visit-times .closed dd::before{content:none}
- .visit-info .note{font-size:.87rem;margin:.28rem 0 0;line-height:1.23}
- .visit-columns>.visit-contact{border-left:1px solid #d5b77d42!important}
- .visit-info address strong,.visit-info .phone{font-size:clamp(1.12rem,4.6vw,1.48rem);white-space:normal;line-height:1.12;margin:0}
- .visit-info address span{font-size:clamp(.87rem,3.55vw,1.04rem);line-height:1.2;margin-top:.25rem}
- .visit-info .phone{white-space:nowrap;max-width:100%;font-size:clamp(1.02rem,4.3vw,1.38rem)}
- .visit-info .actions{padding-top:.55rem;margin-top:auto;width:100%;flex-wrap:nowrap}
- .visit-info .actions .button{width:100%;min-width:0;min-height:44px;padding:.42rem .25rem;font-size:1.05rem;gap:.35rem}
- .visit-info .actions .button .pub-icon{width:16px;height:16px;flex:0 0 16px}
+ .visit-info .note{grid-column:1;grid-row:3;max-width:none;font-size:.81rem;line-height:1.3;margin:.32rem 0 0;color:var(--muted)}
+ .visit-info address,.visit-info .phone{grid-column:1;grid-row:2;align-self:start;text-align:left;margin:0;padding:0;min-width:0}
+ .visit-info address strong,.visit-info .phone{font-size:clamp(1.16rem,4.7vw,1.43rem);line-height:1.12;font-weight:650;white-space:normal;margin:0}
+ .visit-info address span{font-size:1rem;line-height:1.2;margin-top:.12rem}
+ .visit-info .phone{font-size:clamp(1.1rem,4.3vw,1.4rem);white-space:nowrap;max-width:100%}
+ .visit-info .actions{grid-column:2;grid-row:1/span 2;align-self:center;justify-self:stretch;width:100%;margin:0;padding:0;justify-content:center;flex-wrap:nowrap}
+ .visit-info .actions .button{width:100%;min-width:0;min-height:44px;padding:.4rem .3rem;font-size:1.02rem;line-height:1.05;gap:0;border-radius:6px;box-shadow:0 2px 0 #715831,inset 0 1px 0 #ffe2aa30}
+ .visit-info .actions .button .pub-icon{display:none}
 }
 @media(max-width:365px){
- .visit-columns>div,.visit-columns>div:first-child,.visit-columns>div:last-child{padding-inline:.35rem!important}
- .visit-info h3{font-size:1.05rem}
+ .visit-info .visit-columns>div{grid-template-columns:minmax(0,1fr) 79px;column-gap:.45rem;padding-left:31px!important}
+ .visit-info h3 .info-picto{width:23px;height:23px}
  .visit-info .actions .button{font-size:.98rem}
+ .visit-info address span{font-size:.91rem}
+ .visit-info .phone{font-size:1.1rem}
 }

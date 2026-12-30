@@ -1,0 +1,52 @@
+.irish {
+ color:#fff1d7;
+ background:linear-gradient(100deg,#123b2ef2,#0e2d24ed 56%,#081d18ee),url(assets/fond-header.webp) center/cover;
+ border-block:1px solid #ba965eaa;
+ outline:1px solid #dcb57840;outline-offset:-7px;
+}
+.session {display:flex;align-items:center;gap:clamp(20px,3vw,52px);padding-block:clamp(44px,5vw,78px)}
+.harp {width:clamp(130px,13vw,185px);flex:none;color:#ecc585;filter:drop-shadow(0 3px 3px #0006)}
+.session-copy {flex:1}
+.irish h2 {font:italic 400 clamp(2.15rem,3.8vw,3.7rem)/1.15 "Lobster Two",serif;letter-spacing:0;margin:0;color:#ffefd0}
+.irish p {margin:.8rem 0 0;max-width:36ch;font:500 clamp(1.15rem,1.6vw,1.4rem)/1.38 var(--pub-serif);color:#e1e6d9;text-wrap:pretty}
+.next {text-align:center;padding-left:clamp(24px,4vw,70px);border-left:1px solid #ebc48255}
+#when {font:700 .95rem "Alegreya SC",serif;letter-spacing:.14em;color:#eac48a;text-transform:uppercase}
+.next time {display:block;font:600 clamp(1.1rem,1.65vw,1.45rem)/1.45 Lora,serif;margin:.38rem 0 1.15rem}
+.irish .button {gap:.6em;font-size:1.04rem;min-height:46px;padding:.65rem 1rem}
+ .foot .community {display:flex;align-items:center;gap:1rem;white-space:nowrap}
+.community a {display:inline-flex;align-items:center;gap:.32rem;min-height:36px;font:600 .96rem var(--pub-serif);color:#f7e7c9;text-decoration:none}
+.community a:hover {color:#ffd383;text-decoration:underline}
+.community b {font:500 .92rem Lora,serif}
+.community a svg {width:17px;height:17px}
+.stars {font:.9rem/1.2 Arial,sans-serif;background:linear-gradient(90deg,#f3c574 94%,#786848 94%);background-clip:text;color:transparent}
+.next svg,.community svg {width:21px;height:21px;color:#edca89}
+@media(max-width:980px){
+ .session {flex-direction:column;text-align:center;gap:1rem;padding-block:2.45rem}
+ .harp {width:108px}
+ .next {padding:1.15rem 0 0;border:0;border-top:1px solid #e8c88655}
+ .irish p {margin:.65rem auto 0;text-wrap:balance}
+ .irish h2 {font-size:clamp(1.9rem,8.6vw,2.85rem)}
+ .next time {font-size:clamp(1.05rem,4.7vw,1.4rem)}
+ .irish .button {font-size:clamp(.94rem,4.2vw,1.08rem);padding-inline:.7rem;white-space:normal}
+}
+
+@media(min-width:1001px){
+ footer .foot {grid-template-columns:auto 1fr auto auto;gap:clamp(.8rem,2vw,2rem);padding-block:.65rem;min-height:62px}
+}
+@media(max-width:1000px){
+ footer .foot {display:grid;grid-template-columns:auto 1fr auto;gap:0 .55rem;padding-block:.5rem;min-height:0}
+ .foot .community {grid-area:1/2;justify-self:center}
+ footer .foot p {grid-area:2/1/3/-1;text-align:center}
+}
+@media(max-width:700px){
+ footer .foot {grid-template-columns:auto 1fr}
+ .foot .community {grid-area:2/1/3/-1;justify-self:stretch;justify-content:space-between;gap:.25rem}
+ footer .foot p {grid-area:3/1/4/-1;text-align:left}
+ .community a {min-height:38px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .harp {transition:filter .45s}
+ .irish:hover .harp {filter:drop-shadow(0 0 9px #edbd694a)}
+}
+.opening .call-hint:not([hidden]) {display:block;font:600 1rem/1.6 var(--pub-serif);color:#fff3dc;text-decoration:underline;text-underline-offset:.2em}
+.opening:has(.call-hint:not([hidden]))::after {display:none}
